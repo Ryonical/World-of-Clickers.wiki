@@ -1,0 +1,1 @@
+OK now that you have 20 gold you can get Bob the button to get Bob is labeled "Bob Powers" with this you can get your first ally that will attack and deal damage every half second.
