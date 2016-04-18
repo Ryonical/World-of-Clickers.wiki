@@ -109,4 +109,4 @@ Click attack.
 
 Congratulations you just made your 5th gold!
 
-Now you should go to 5 gold and going strong!
+Now you should go to "5 gold and going strong!"
