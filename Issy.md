@@ -1,0 +1,1 @@
+OK now that you have 1000 gold you can get Issy the button to get Issy is labeled "Issy" with this you can get your second ally that will attack and deal damage every quarter second.
