@@ -1,1 +1,1 @@
-l
+OK now that you have 2500 gold you can get Skeeldude the button to get Bob is labeled "Skeeldude" with this you can get your third ally that will attack and deal damage every tenth second
