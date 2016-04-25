@@ -1,1 +1,1 @@
-OK now that you have 10000 gold you can get Ryonical the button to get Ryonical is labeled "Ryonical the destroyer" with this you can get your third ally that will attack and deal damage every quarter second.
+OK now that you have 25000 gold you can get Ryonical the button to get Ryonical is labeled "Ryonical the destroyer" with this you can get your third ally that will attack and deal damage every quarter second.
