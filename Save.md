@@ -1,0 +1,1 @@
+Once you have progressed in the game you may want to save your profile so press Save or if you want to do it automatically then press Auto Save.
